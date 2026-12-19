@@ -2,13 +2,13 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "COTA ZERO — Hidromorfologia de Portugal",
+  title: "SUBSOLO — Recursos Endógenos de Portugal",
   description:
-    "Simulador sistémico mobile-first de relevo, litologia, bacias hidrográficas e escoamento em Portugal.",
+    "Simulador sistémico mobile-first de recursos endógenos, extração, transformação e requalificação em Portugal Continental.",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "Cota Zero",
+    title: "Subsolo",
   },
 };
 

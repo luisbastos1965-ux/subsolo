@@ -2,9 +2,10 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "COTA ZERO — Módulo B1 (Tema 1)",
-    short_name: "Cota Zero",
-    description: "Simulador de perfil topográfico, litologia e escoamento em Portugal.",
+    name: "SUBSOLO — Módulo B1 (Tema 2)",
+    short_name: "Subsolo",
+    description:
+      "Simulador de recursos endógenos, extração, transformação e requalificação em Portugal Continental.",
     start_url: "/",
     display: "standalone",
     background_color: "#0c0a09",

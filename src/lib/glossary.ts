@@ -1,50 +1,42 @@
 export interface GlossaryEntry {
   term: string;
   definition: string;
-  pageRef?: string;
 }
 
-export const MB1_T2_GLOSSARY: Record<string, GlossaryEntry> = {
+export const MB1_T2_GLOSSARY = {
   macico_hesperico: {
     term: "Maciço Hespérico",
     definition:
-      "Também designado Maciço Antigo, é a unidade morfoestrutural mais extensa e antiga de Portugal continental, formada por rochas duras (granitos, xistos, quartzitos) e rica em minerais metálicos.",
-    pageRef: "MB1, p. 22 e 31",
+      "Unidade morfoestrutural mais antiga e extensa de Portugal Continental, formada por rochas duras (granitos e xistos). Concentra a maioria dos minerais metálicos, rochas ornamentais e águas termais.",
   },
   recursos_endogenos: {
-    term: "Recursos endógenos",
+    term: "Recursos Endógenos",
     definition:
-      "Bens ou recursos próprios de um país ou região (naturais ou humanos) que a população tem à sua disposição.",
-    pageRef: "MB1, p. 55",
+      "Bens ou recursos naturais próprios de um país ou região (como minerais, rochas ornamentais, águas termais e energia geotérmica), que geram riqueza e desenvolvimento local.",
   },
   recursos_exogenos: {
-    term: "Recursos exógenos",
+    term: "Recursos Exógenos",
     definition:
-      "Bens ou recursos disponíveis noutro país ou região que precisam de ser importados.",
-    pageRef: "MB1, p. 57",
-  },
-  geotermia: {
-    term: "Energia geotérmica",
-    definition:
-      "Energia renovável que resulta do aproveitamento do calor do interior da Terra. Permite produção 24h/dia nos Açores, mas não pode ser transportada para o continente.",
-    pageRef: "MB1, p. 26 e 44",
-  },
-  industria_extrativa: {
-    term: "Indústria extrativa",
-    definition:
-      "Ramo da indústria dedicado à exploração de recursos em estado bruto diretamente da Natureza (minas e pedreiras).",
-    pageRef: "MB1, p. 48",
+      "Bens ou recursos disponíveis noutros países ou regiões que Portugal importa. No setor energético (petróleo e gás natural), geram uma dependência externa entre 70% e 90%.",
   },
   jazida: {
     term: "Jazida",
     definition:
-      "Depósito natural (em afloramento ou no subsolo) de grande concentração de minério cujo valor económico justifica a exploração.",
-    pageRef: "MB1, p. 52",
+      "Depósito natural (à superfície ou em profundidade) com grande concentração de minério, cujo valor económico justifica a sua exploração.",
+  },
+  industria_extrativa: {
+    term: "Indústria Extrativa",
+    definition:
+      "Ramo da indústria dedicado à extração de recursos minerais e rochas em estado bruto diretamente da Natureza (em minas ou pedreiras).",
   },
   termalismo: {
     term: "Termalismo",
     definition:
-      "Aproveitamento das águas minerais e termais para fins terapêuticos, bem-estar e lazer em estâncias termais.",
-    pageRef: "MB1, p. 36",
+      "Aproveitamento sustentável das águas minerais e termais para fins terapêuticos, bem-estar e lazer em estâncias termais, com baixo impacto ambiental.",
   },
-};
+  energia_geotermica: {
+    term: "Energia Geotérmica",
+    definition:
+      "Energia renovável endógena que resulta do aproveitamento do calor do interior da Terra. Nos Açores (Ribeira Grande, Pico Vermelho e Pico Alto), é uma fonte limpa que produz eletricidade 24h/dia.",
+  },
+} as const satisfies Record<string, GlossaryEntry>;
